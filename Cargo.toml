@@ -54,7 +54,7 @@ rustc-hash = "2"
 rayon = "1"
 # `onepage types`: tsrs, the TypeScript 7 checker ported to Rust, with its type-aware rules,
 # behind the off-by-default `types` feature. A beta: exact pin. Needs Rust 1.100.
-tsrs_lint = "=7.1.0-beta.tsrs5"
+tsrs_lint = "=7.1.0-beta.tsrs9"
 # `onepage test`: a JavaScript engine in Rust, behind the off-by-default `test` feature.
 boa_engine = "0.22"
 
